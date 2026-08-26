@@ -5,7 +5,7 @@
  * This file controls what is imported from /_sass
  *
  * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
 @import
@@ -37,3 +37,182 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+/* ==========================================================================
+   HAO SONG — SITE POLISH
+   ========================================================================== */
+
+/* Calm spacing and a readable measure for academic content. */
+#main {
+  margin-top: 2.4em;
+}
+
+.page__content {
+  max-width: 850px;
+  line-height: 1.7;
+
+  p {
+    margin-bottom: 1.35em;
+  }
+
+  h1 {
+    margin-top: 1.9em;
+    margin-bottom: 0.7em;
+    font-size: 1.55em;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  h2,
+  h3 {
+    margin-top: 1.65em;
+    margin-bottom: 0.6em;
+    line-height: 1.3;
+  }
+
+  ul,
+  ol {
+    padding-left: 1.35em;
+  }
+
+  li {
+    margin-bottom: 0.45em;
+  }
+}
+
+.page__title {
+  margin-bottom: 0.9em;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Keep the complete portrait visible instead of forcing it into a circle. */
+.author__avatar > img {
+  display: block;
+  width: 100%;
+  max-width: 175px;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  padding: 4px;
+  border: 1px solid var(--global-border-color);
+  border-radius: 14px;
+  background: var(--global-bg-color);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
+}
+
+.author__name {
+  letter-spacing: -0.01em;
+}
+
+.author__bio {
+  line-height: 1.55;
+}
+
+.author__urls a {
+  border-radius: 4px;
+  transition: color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    transform: translateX(2px);
+  }
+}
+
+/* Add a quiet separation without making the navigation feel heavy. */
+.masthead {
+  box-shadow: 0 2px 16px rgba(15, 23, 42, 0.04);
+}
+
+/* Preserve all footer information while reducing its visual footprint. */
+body {
+  padding-bottom: 5.25em;
+}
+
+.page__footer {
+  margin-top: 2em;
+  border-top-color: var(--global-border-color);
+
+  footer {
+    margin-top: 0;
+    padding: 0.45rem 1rem 0.5rem;
+  }
+}
+
+.page__footer-follow {
+  line-height: 1.2;
+
+  li {
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 0.72rem;
+  }
+
+  a {
+    padding-right: 8px;
+  }
+}
+
+.page__footer-copyright {
+  font-size: 0.65rem;
+  line-height: 1.35;
+}
+
+@media screen and (min-width: 900px) {
+  .page__footer footer {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 1.25rem;
+  }
+
+  .page__footer-copyright {
+    text-align: right;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  #main {
+    margin-top: 1.5em;
+  }
+
+  .author__avatar {
+    width: 92px;
+  }
+
+  .author__avatar > img {
+    width: 84px;
+    max-width: 84px;
+    padding: 3px;
+    border-radius: 10px;
+  }
+
+  .author__content {
+    padding-left: 14px;
+  }
+
+  .page__content {
+    line-height: 1.65;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+
+  .page__footer {
+    margin-top: 2.25em;
+
+    footer {
+      padding: 0.55rem 1rem 0.65rem;
+    }
+  }
+
+  .page__footer-follow {
+    margin-bottom: 0.3rem;
+  }
+
+  .page__footer-copyright {
+    font-size: 0.62rem;
+  }
+}
