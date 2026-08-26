@@ -5,32 +5,19 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>You can also find my work on <a href="https://scholar.google.com/citations?user=S17ORugAAAAJ&hl=en">Google Scholar</a>.</p>
 
-{% include base_path %}
+<h2>Journal Articles</h2>
+<ol>
+  <li><strong>Song, H.</strong>, Lyu, J., Yip, H., &amp; Cheung, C. M. K. (2026). Accountability over transparency: A heuristic path to calibrated trust in LLM medical advice. <em>AI Evidence-Based Medicine</em>.</li>
+  <li><strong>Song, H.</strong>, Lyu, J., Zhang, L., &amp; Cheung, C. M. K. (2025). A multimodal framework for early detection and classification of social isolation and loneliness among Chinese older adults. <em>Briefings in Bioinformatics</em>, 26(Supplement 1), i20.</li>
+  <li><strong>Song, H.</strong>, Liu, X., Yu, S., &amp; Zhong, X. (2022). Binaural localization algorithm based on deep learning. <em>Technical Acoustics</em>, 41(4), 602–607.</li>
+</ol>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2>Conference Proceedings</h2>
+<ol>
+  <li>Chen, J., <strong>Song, H.</strong>, Chen, S., Lyu, J., &amp; Cheung, C. M. K. (forthcoming). The impact of digital divide on the health outcomes of the elderly: A literature analysis. <em>Proceedings of the International Conference on Electronic Business (ICEB 2026)</em>, Beijing, China.</li>
+  <li><strong>Song, H.</strong>, Lyu, J., &amp; Cheung, C. M. K. (2026). Digital interventions for social isolation and loneliness among older adults: A systematic review. <em>Proceedings of the 59th Hawaii International Conference on System Sciences (HICSS)</em>, Hawaii, USA.</li>
+  <li>Li, Z., Xiao, Z., <strong>Song, H.</strong>, &amp; Xu, X. (2024). Impact of downvotes on bot and user engagement in a blockchain-based social media platform. <em>Proceedings of the International Conference on Electronic Business (ICEB 2024)</em>, Zhuhai, China.</li>
+  <li><strong>Song, H.</strong>, &amp; Ai, D. (2023). Modeling and simulation of user behavior under the influence of network information cocoon. <em>Proceedings of the 2023 15th International Conference on Intelligent Human-Machine Systems and Cybernetics (IHMSC)</em>, 63–66. IEEE.</li>
+</ol>
